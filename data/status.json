@@ -654,12 +654,12 @@
   },
   "2026-12-03": {
    "app": [
-    28,
-    28
+    29,
+    29
    ],
    "docs": [
-    28,
-    28
+    29,
+    29
    ]
   }
  },
@@ -668,21 +668,21 @@
   "app": {
    "fails": 0,
    "first_fail": null,
-   "last_checked": "2026-12-03T06:33:52Z",
+   "last_checked": "2026-12-03T06:48:55Z",
    "last_error": null,
-   "last_ms": 355,
+   "last_ms": 429,
    "since": "2026-09-30T11:20:54Z",
    "status": "up"
   },
   "docs": {
    "fails": 0,
    "first_fail": null,
-   "last_checked": "2026-12-03T06:33:52Z",
+   "last_checked": "2026-12-03T06:48:55Z",
    "last_error": null,
-   "last_ms": 628,
+   "last_ms": 681,
    "since": "2026-09-30T11:20:54Z",
    "status": "up"
   }
  },
- "updated": "2026-12-03T06:33:52Z"
+ "updated": "2026-12-03T06:48:55Z"
 }
