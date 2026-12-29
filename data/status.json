@@ -12,16 +12,6 @@
   }
  ],
  "days": {
-  "2026-09-30": {
-   "app": [
-    25,
-    25
-   ],
-   "docs": [
-    25,
-    25
-   ]
-  },
   "2026-10-01": {
    "app": [
     100,
@@ -911,6 +901,16 @@
     101,
     101
    ]
+  },
+  "2026-12-29": {
+   "app": [
+    1,
+    1
+   ],
+   "docs": [
+    1,
+    1
+   ]
   }
  },
  "incidents": [],
@@ -918,21 +918,21 @@
   "app": {
    "fails": 0,
    "first_fail": null,
-   "last_checked": "2026-12-28T23:51:27Z",
+   "last_checked": "2026-12-29T00:06:30Z",
    "last_error": null,
-   "last_ms": 452,
+   "last_ms": 543,
    "since": "2026-09-30T11:20:54Z",
    "status": "up"
   },
   "docs": {
    "fails": 0,
    "first_fail": null,
-   "last_checked": "2026-12-28T23:51:27Z",
+   "last_checked": "2026-12-29T00:06:30Z",
    "last_error": null,
-   "last_ms": 1016,
+   "last_ms": 887,
    "since": "2026-09-30T11:20:54Z",
    "status": "up"
   }
  },
- "updated": "2026-12-28T23:51:27Z"
+ "updated": "2026-12-29T00:06:30Z"
 }
