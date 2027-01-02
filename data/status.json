@@ -904,12 +904,12 @@
   },
   "2027-01-02": {
    "app": [
-    2,
-    2
+    3,
+    3
    ],
    "docs": [
-    2,
-    2
+    3,
+    3
    ]
   }
  },
@@ -918,21 +918,21 @@
   "app": {
    "fails": 0,
    "first_fail": null,
-   "last_checked": "2027-01-02T00:28:44Z",
+   "last_checked": "2027-01-02T00:43:46Z",
    "last_error": null,
-   "last_ms": 393,
+   "last_ms": 377,
    "since": "2026-09-30T11:20:54Z",
    "status": "up"
   },
   "docs": {
    "fails": 0,
    "first_fail": null,
-   "last_checked": "2027-01-02T00:28:44Z",
+   "last_checked": "2027-01-02T00:43:46Z",
    "last_error": null,
-   "last_ms": 630,
+   "last_ms": 610,
    "since": "2026-09-30T11:20:54Z",
    "status": "up"
   }
  },
- "updated": "2027-01-02T00:28:44Z"
+ "updated": "2027-01-02T00:43:46Z"
 }
